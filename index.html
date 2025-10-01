@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Journey Automation - Presentation</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Slide Navigation -->
+        <div class="slide-nav">
+            <button class="nav-btn" id="prevBtn">
+                <i class="fas fa-chevron-left"></i>
+                Previous
+            </button>
+            <div class="slide-indicator">
+                <span id="currentSlide">1</span> / <span id="totalSlides">7</span>
+            </div>
+            <button class="nav-btn" id="nextBtn">
+                Next
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- Slide 1: Title Slide -->
+        <div class="slide active" data-slide="1">
+            <div class="slide-content title-slide">
+                <div class="title-content">
+                    <h1>Customer Journey Automation</h1>
+                    <p class="subtitle">Transform Your Business with Smart, Automated Follow-Up</p>
+                    <div class="title-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <p class="description">A complete system that nurtures leads, supports customers, and grows your business automatically</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Overview of 4 Phases -->
+        <div class="slide" data-slide="2">
+            <div class="slide-content">
+                <h2>The Complete Customer Journey</h2>
+                <p class="slide-subtitle">Four phases that work together to maximize every opportunity</p>
+                
+                <div class="phases-overview">
+                    <div class="phase-card">
+                        <div class="phase-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Phase 1</h3>
+                        <h4>First Contact & Building Trust</h4>
+                        <p>Turn visitors into interested prospects with helpful content and gentle follow-up</p>
+                    </div>
+                    
+                    <div class="phase-card">
+                        <div class="phase-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <h3>Phase 2</h3>
+                        <h4>Making a Decision</h4>
+                        <p>Guide prospects to purchase with the right timing and gentle reminders</p>
+                    </div>
+                    
+                    <div class="phase-card">
+                        <div class="phase-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Phase 3</h3>
+                        <h4>Student Experience & Support</h4>
+                        <p>Help customers succeed with automatic check-ins and helpful guidance</p>
+                    </div>
+                    
+                    <div class="phase-card">
+                        <div class="phase-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Phase 4</h3>
+                        <h4>Sharing Their Experience</h4>
+                        <p>Turn happy customers into advocates who recommend your business</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Phase 1 Details -->
+        <div class="slide" data-slide="3">
+            <div class="slide-content">
+                <h2>Phase 1: First Contact & Building Trust</h2>
+                <p class="slide-subtitle">Building relationships before making any sales pitch</p>
+                
+                <div class="flow-diagram">
+                    <div class="flow-step">
+                        <div class="step-box start">
+                            <i class="fas fa-eye"></i>
+                            <span>Customer sees your ad or social post</span>
+                        </div>
+                        <div class="arrow">↓</div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="step-box">
+                            <i class="fas fa-file-alt"></i>
+                            <span>Fills out form for free resource</span>
+                        </div>
+                        <div class="arrow">↓</div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="step-box">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Instantly receives welcome text & email</span>
+                        </div>
+                        <div class="arrow">↓</div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="decision-box">
+                            <i class="fas fa-question"></i>
+                            <span>Do they engage with the first message?</span>
+                        </div>
+                        <div class="decision-branches">
+                            <div class="branch">
+                                <span class="branch-label yes">YES</span>
+                                <div class="arrow">→</div>
+                                <div class="step-box success">
+                                    <i class="fas fa-gift"></i>
+                                    <span>Receives main offer</span>
+                                </div>
+                            </div>
+                            <div class="branch">
+                                <span class="branch-label no">NOT YET</span>
+                                <div class="arrow">→</div>
+                                <div class="step-box">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Gets helpful follow-up messages</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Phase 2 Details -->
+        <div class="slide" data-slide="4">
+            <div class="slide-content">
+                <h2>Phase 2: Making a Decision</h2>
+                <p class="slide-subtitle">Gentle guidance toward purchase without pressure</p>
+                
+                <div class="flow-diagram">
+                    <div class="flow-step">
+                        <div class="step-box start">
+                            <i class="fas fa-gift"></i>
+                            <span>Customer receives main offer introduction</span>
+                        </div>
+                        <div class="arrow">↓</div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="decision-box">
+                            <i class="fas fa-question"></i>
+                            <span>Are they ready to purchase?</span>
+                        </div>
+                        <div class="decision-branches">
+                            <div class="branch">
+                                <span class="branch-label yes">YES!</span>
+                                <div class="arrow">→</div>
+                                <div class="step-box success">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Completes purchase</span>
+                                </div>
+                            </div>
+                            <div class="branch">
+                                <span class="branch-label no">NOT YET</span>
+                                <div class="arrow">→</div>
+                                <div class="step-box">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Gets friendly reminder later</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="key-benefits">
+                        <h4>Why This Works:</h4>
+                        <ul>
+                            <li><i class="fas fa-user-clock"></i> Respects customer timing</li>
+                            <li><i class="fas fa-heart"></i> No pushy sales tactics</li>
+                            <li><i class="fas fa-repeat"></i> Gentle reminders keep you top-of-mind</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Phase 3 Details -->
+        <div class="slide" data-slide="5">
+            <div class="slide-content">
+                <h2>Phase 3: Student Experience & Support</h2>
+                <p class="slide-subtitle">Ensuring customer success with automatic support</p>
+                
+                <div class="flow-diagram">
+                    <div class="flow-step">
+                        <div class="step-box start">
+                            <i class="fas fa-envelope-open"></i>
+                            <span>Instant welcome & onboarding email</span>
+                        </div>
+                        <div class="arrow">↓</div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="step-box">
+                            <i class="fas fa-unlock"></i>
+                            <span>Access to product & community</span>
+                        </div>
+                        <div class="arrow">↓</div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="decision-box">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Are they making progress?</span>
+                        </div>
+                        <div class="decision-branches">
+                            <div class="branch">
+                                <span class="branch-label yes">YES</span>
+                                <div class="arrow">→</div>
+                                <div class="step-box success">
+                                    <i class="fas fa-graduation-cap"></i>
+                                    <span>Completes the course!</span>
+                                </div>
+                            </div>
+                            <div class="branch">
+                                <span class="branch-label no">INACTIVE</span>
+                                <div class="arrow">→</div>
+                                <div class="step-box">
+                                    <i class="fas fa-life-ring"></i>
+                                    <span>Friendly check-in: "Need help?"</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="key-benefits">
+                        <h4>Customer Success Features:</h4>
+                        <ul>
+                            <li><i class="fas fa-robot"></i> Automatic progress tracking</li>
+                            <li><i class="fas fa-hands-helping"></i> Proactive support offers</li>
+                            <li><i class="fas fa-users"></i> Community access for peer support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Phase 4 Details -->
+        <div class="slide" data-slide="6">
+            <div class="slide-content">
+                <h2>Phase 4: Sharing Their Experience</h2>
+                <p class="slide-subtitle">Turning satisfied customers into business advocates</p>
+                
+                <div class="flow-diagram">
+                    <div class="flow-step">
+                        <div class="step-box start">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>Course completed - feedback request sent</span>
+                        </div>
+                        <div class="arrow">↓</div>
+                    </div>
+                    
+                    <div class="flow-step">
+                        <div class="decision-box">
+                            <i class="fas fa-star"></i>
+                            <span>How was your experience? (1-5 stars)</span>
+                        </div>
+                        <div class="decision-branches">
+                            <div class="branch">
+                                <span class="branch-label high">4-5 STARS</span>
+                                <div class="arrow">→</div>
+                                <div class="step-box success">
+                                    <i class="fab fa-google"></i>
+                                    <span>Invited to share on Google</span>
+                                </div>
+                            </div>
+                            <div class="branch">
+                                <span class="branch-label low">1-3 STARS</span>
+                                <div class="arrow">→</div>
+                                <div class="step-box">
+                                    <i class="fas fa-comments"></i>
+                                    <span>Private feedback for improvement</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="outcomes">
+                        <div class="outcome-card positive">
+                            <i class="fas fa-bullhorn"></i>
+                            <h4>Happy Customers Become</h4>
+                            <p><strong>Public Advocates</strong></p>
+                            <p>Sharing positive reviews and recommendations</p>
+                        </div>
+                        <div class="outcome-card improvement">
+                            <i class="fas fa-tools"></i>
+                            <h4>Feedback Helps</h4>
+                            <p><strong>Continuous Improvement</strong></p>
+                            <p>Private insights to enhance your offering</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Benefits & Next Steps -->
+        <div class="slide" data-slide="7">
+            <div class="slide-content">
+                <h2>Why This System Transforms Your Business</h2>
+                <p class="slide-subtitle">The benefits of automated customer journey management</p>
+                
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-magnet"></i>
+                        </div>
+                        <h4>Never Miss a Lead</h4>
+                        <p>Automated follow-up ensures no prospect falls through the cracks</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h4>Build Trust Naturally</h4>
+                        <p>Helpful content and support before any sales pitch</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <h4>Support Students Automatically</h4>
+                        <p>Check-ins and help offers exactly when customers need them most</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4>Create Brand Advocates</h4>
+                        <p>Automatic review requests turn satisfied customers into promoters</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4>Save Hours of Manual Work</h4>
+                        <p>System runs 24/7 without your constant involvement</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4>Predictable Growth</h4>
+                        <p>Consistent processes lead to consistent, scalable results</p>
+                    </div>
+                </div>
+                
+                <div class="next-steps">
+                    <h3>Ready to Get Started?</h3>
+                    <p>Let's discuss how this system can work for your specific business</p>
+                    <button class="btn btn--primary btn--lg">
+                        <i class="fas fa-calendar-alt"></i>
+                        Schedule Your Consultation
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
